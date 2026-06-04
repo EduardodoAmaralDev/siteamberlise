@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amberlise Eletrônicos</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Define que todos os textos e titulos usarão a fonte Montserrat -->
+    <style>
+        body, h1, h2, h3, h4, h5, h6 {
+            font-family: "Montserrat", sans-serif;
+        }
+        /* Define o fundo preto e texto branco para todo o site */
+        body {
+            background-color: black;
+            color: white;
+        }
+        /*Define que a barra lateral terá 120px de largura e fundo cinza escuro para gerar destaque*/
+        .w3-sidebar {
+            width: 120px;
+            background: #222;
+        }
+
+        #main {
+            margin-left: 120px; /*desloca o conteudo 120px para a direita para evitar que fique embaixo da sidebar*/
+        }
+
+        .w3-row-padding img { /*adiciona espaçamento na parte inferior das imagens de 12px*/
+            margin-bottom: 12px;
+        }
+
+        /* Responsividade para telas menores que 600px, caso usuario utilize smartphone ou tablet */
+        @media only screen and (max-width:600px) {
+            #main {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+   <!--Cria o container da barra lateral, com os links para as seções do site. w3-hide-small esconde a barra lateral em telas menores que 600px, e w3-center centraliza os itens da barra lateral -->
+    <nav class="w3-sidebar w3-bar-block w3-center w3-hide-small">
+        <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-home w3-xxlarge"></i>
+            <p>HOME</p>
+        </a>
+        <a href="#produtos" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-shopping-bag w3-xxlarge"></i>
+            <p>PRODUTOS</p>
+        </a>
+        <a href="#parceiros" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-handshake-o w3-xxlarge"></i>
+            <p>PARCEIROS</p>
+        </a>
+        <a href="#faq" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-question-circle w3-xxlarge"></i>
+            <p>FAQ</p>
+        </a>
+        <a href="#contato" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-envelope w3-xxlarge"></i>
+            <p>CONTATO</p>
+        </a>
+    </nav>
+
+    <div class="w3-top w3-hide-large w3-hide-medium"> <!-- w3-hide-large e w3-hide-medium escondem a barra de navegação superior em telas maiores que 600px, e w3-top fixa a barra no topo da tela -->
+        <nav class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-center w3-small"> <!--transforma o elemento em barra, define cor preta, coloca opacidade e diminui o elemento em telas menores-->
+            <a href="#home" class="w3-bar-item w3-button" style="width:20%">HOME</a> <!--define home como botão clicavel e com tamanho de 20%da barra-->
+            <a href="#produtos" class="w3-bar-item w3-button" style="width:20%">PRODUTOS</a> <!--define como botão clicavel e tamanho de 20% da barra-->
+            <a href="#parceiros" class="w3-bar-item w3-button" style="width:20%">PARCEIROS</a><!--define como botão clicavel e tamanho de 20% dabarra-->
+            <a href="#faq" class="w3-bar-item w3-button" style="width:20%">FAQ</a> <!--define como botão clicavel e tamanho de 20% da barra-->
+            <a href="#contato" class="w3-bar-item w3-button" style="width:20%">CONTATO</a>
+        </nav>
+    </div>
+
+    <div class="w3-padding-large" id="main">
+                <!-- container do home, com logo, titulo, descrição e banner. w3-padding-large adiciona espaçamento interno grande, w3-center centraliza o conteúdo, e id home é usado para o link da barra lateral -->
+        <header class="w3-container w3-padding-32 w3-center" id="home">
+            <img src="IMG/logo.png" alt="Logo Amberlise" class="w3-image" width="300">
+            <h1 class="w3-text-cyan">Amberlise Eletrônicos</h1>
+            <p class="w3-large">Atendendo clientes desde 2000, oferecendo produtos de qualidade.</p>
+            <img src="IMG/banner.png" alt="Banner de produtos Amberlise" class="w3-image" style="width: 80%;">
+        </header>
+
+        <div class="w3-content w3-padding-64">
+            <h2 class="w3-text-cyan">Nossa História</h2>
+            <hr style="width:200px" class="w3-opacity">
+            <p>
+                A Amberlise Eletrônicos foi fundada no ano de 2000 com o objetivo de oferecer 
+                atendimento personalizado e produtos de qualidade. Desde então, temos crescido 
+                e nos adaptado às mudanças do mercado, sempre mantendo nosso compromisso com a 
+                satisfação do cliente.
+            </p>
+
+            <h2 class="w3-text-cyan">Missão</h2>
+            <p>Oferecer produtos de qualidade e atendimento personalizado.</p>
+
+            <h2 class="w3-text-cyan">Valores</h2>
+            <ul class="w3-ul w3-white w3-text-black">
+                <li>Qualidade</li>
+                <li>Compromisso</li>
+                <li>Transparência</li>
+                <li>Satisfação do Cliente</li>
+            </ul>
+
+            <div class="w3-row w3-padding-16 w3-section w3-light-grey w3-text-black w3-center">
+                <div class="w3-third">
+                    <span class="w3-xlarge">10000+</span>
+                    <br>Clientes Atendidos
+                </div>
+                <div class="w3-third">
+                    <span class="w3-xlarge">500+</span>
+                    <br>Produtos Oferecidos
+                </div>
+                <div class="w3-third">
+                    <span class="w3-xlarge">26 Anos</span>
+                    <br>de Experiência
+                </div>
+            </div>
+        </div>
+
+
+    <div class="w3-content w3-padding-64" id="produtos">
+            <h2 class="w3-text-cyan">Produtos</h2>
+            <hr style="width:200px" class="w3-opacity">
+            <p>Confira nossos produtos em destaque</p>
+
+        <div class="w3-content w3-section w3-center" style="max-width:500px">
+                    
+            <div class="slide">
+                <img src="IMG/cr_lg.jpg" class="w3-animate-left w3-round w3-hover-opacity" style="width:100%">
+                <p>Controle remoto para Smart TVs</p>
+                <a href="https://pixabay.com/pt/images/search/fone%20bluetooth/">
+                    Imagens disponíveis em Pixabay
+                </a>
+            </div>
+
+            <div class="slide">
+                <img src="IMG/carregador.jpg" class="w3-animate-right w3-round w3-hover-opacity"style="width:100%">
+                <p>Carregador para dispositivos eletrônicos</p>
+                <a href="https://pixabay.com/pt/images/search/fone%20bluetooth/">
+                    Imagens disponíveis em Pixabay
+                </a>
+            </div>
+
+            <div class="slide">
+                <img src="IMG/fone.jpg" class="w3-animate-left w3-round w3-hover-opacity"style="width:100%">
+                <p>Fones de ouvido sem fio</p>
+                <a href="https://pixabay.com/pt/images/search/fone%20bluetooth/">
+                    Imagens disponíveis em Pixabay
+                </a>
+            </div>
+
+            <div class="slide">
+                <img src="IMG/teclado.jpg" class="w3-animate-right w3-round w3-hover-opacity" style="width:100%">
+                <p>Teclado mecânico para computadores</p>
+                <a href="https://pixabay.com/pt/images/search/teclado/">
+                    Imagens disponíveis em Pixabay
+                </a>
+            </div>
+
+        </div>
+            <script> 
+                var index = 0;
+                carousel();
+                function carousel() {
+                var i;
+                var x = document.getElementsByClassName("slide"); //armazena os elementos da classe slide na variável x
+                for (i = 0; i < x.length; i++) { //percorre os elemtos da classe e esconde todos, depois mostra apenas um
+                x[i].style.display = "none"; //esconde o elemento atual do loop
+                } 
+                index++; //incrementa o índice para mostrar o próximo elemento
+                if (index > x.length) { index = 1 } //se o index for maior que o número de elementos, reinicia o ciclo
+                x[index - 1].style.display = "block"; //exibe o elemento que está no index atual
+                setTimeout(carousel, 2000); //exibe a imagem por 2 segundo e depois faz a troca para a próxima
+                }
+            </script>
+    </div>
+
+            <!-- container da seção de parceiros, com logos das marcas. w3-content centraliza o conteúdo e limita a largura, w3-padding-64 adiciona espaçamento interno grande, e id parceiros é usado para o link da barra lateral -->
+        <div class="w3-content w3-padding-64" id="parceiros">
+            <h2 class="w3-text-cyan">Parceiros</h2>
+            <hr style="width:200px" class="w3-opacity">
+            <p>Principais marcas que revendemos</p>
+            
+            <div class="w3-row-padding">
+                <div class="w3-third">
+                    <img src="IMG/lelong.png" alt="Logo Lelong" style="width:100%" class="w3-opacity w3-hover-opacity-off">
+                </div>
+                <div class="w3-third">
+                    <img src="IMG/philips.png" alt="Logo Philips" style="width:100%" class="w3-opacity w3-hover-opacity-off">
+                </div>
+                <div class="w3-third">
+                    <img src="IMG/flex.png" alt="Logo Flex" style="width:100%" class="w3-opacity w3-hover-opacity-off">
+                </div>
+            </div>
+        </div>
+                <!-- container da seção de perguntas frequentes, com perguntas e respostas. w3-content centraliza o conteúdo e limita a largura, w3-padding-64 adiciona espaçamento interno grande, e id faq é usado para o link da barra lateral -->
+        <div class="w3-content w3-padding-64" id="faq">
+            <h2 class="w3-text-cyan">Perguntas Frequentes</h2>
+            <hr style="width:200px" class="w3-opacity">
+            
+            <div class="w3-panel w3-light-grey w3-text-black w3-padding-16"> <!--w3-panel cria um painel com bordas arredondadas, w3-light-grey define o fundo cinza claro, w3-text-black define a cor do texto como preto, e w3-padding-16 adiciona espaçamento interno médio-->
+                <h4>Quais serviços a empresa oferece?</h4>
+                <p>Venda de produtos eletrônicos, suporte técnico e consultoria personalizada.</p>
+            </div>
+
+            <div class="w3-panel w3-light-grey w3-text-black w3-padding-16">
+                <h4>Vocês oferecem suporte técnico?</h4>
+                <p>Sim. Disponibilizamos suporte e manutenção para todos os clientes.</p>
+            </div>
+
+            <div class="w3-panel w3-light-grey w3-text-black w3-padding-16">
+                <h4>Como solicitar um orçamento?</h4>
+                <p>Entre em contato por e-mail ou telefone e nossa equipe retornará rapidamente.</p>
+            </div>
+        </div>
+
+        <div class="w3-content w3-padding-64" id="contato">
+            <!-- container do rodapé, com informações de contato e redes sociais. w3-content centraliza o conteúdo e limita a largura, w3-padding-64 adiciona espaçamento interno grande, w3-text-cyan define a cor do texto como ciano, w3-xlarge aumenta o tamanho do texto, e w3-center centraliza o conteúdo -->
+        <footer class="w3-content w3-padding-64 w3-text-cyan w3-xlarge w3-center">
+            <p class="w3-medium w3-text-white">amberlise.eletronica@hotmail.com</p> <!--w3-medium define o tamanho do texto como médio, e w3-text-white define a cor do texto como branco-->
+            <p class="w3-medium w3-text-white">Whatsapp (16) 99216-3152</p>
+            <a href="https://www.facebook.com/amberlisecontroles/" target="_blank" rel="noopener noreferrer">
+                <i class="fa fa-facebook-official w3-hover-opacity"></i>
+            </a>
+            <p class="w3-medium w3-text-grey w3-margin-top">
+                Powered by Amberlise Eletrônicos
+            </p>
+        </footer>
+        </div>
+
+    </div> 
+</body>
+</html>
